@@ -1,0 +1,1 @@
+el código demuestra los conceptos básicos de la Programación Orientada a Objetos (POO) en Python: cómo definir una clase con atributos y métodos, cómo crear objetos a partir de esa clase y cómo interactuar con ellos modificando sus atributos o llamando a sus métodos.
